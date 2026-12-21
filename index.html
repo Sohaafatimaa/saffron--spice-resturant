@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Saffron & Spice | Restaurant</title>
+
+    <!-- External CSS -->
+    <link rel="stylesheet" href="styles.css">
+
+    <!-- Internal CSS -->
+    <style>
+        html {
+            scroll-behavior: smooth;
+        }
+
+        .welcome-message {
+            text-align: center;
+            padding: 15px;
+        }
+    </style>
+
+    <!-- JavaScript -->
+    <script src="script.js" defer></script>
+</head>
+
+<body>
+
+    <!-- Header and Navigation -->
+    <header>
+        <nav class="navbar">
+            <h2 class="logo">Saffron & Spice</h2>
+
+            <ul class="nav-links">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#menu">Menu</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+
+        <!-- Hero Section -->
+        <section id="home" class="hero">
+
+            <div class="hero-content">
+
+                <p class="welcome-message">
+                    WELCOME TO SAFFRON & SPICE
+                </p>
+
+                <h1>Good Food, Great Moments</h1>
+
+                <p>
+                    Experience delicious flavors, fresh ingredients
+                    and unforgettable dining moments.
+                </p>
+
+                <a href="#menu" class="btn">Explore Our Menu</a>
+
+            </div>
+
+        </section>
+
+        <!-- About Section -->
+        <section id="about" class="about">
+
+            <h2>About Our Restaurant</h2>
+
+            <p>
+                Saffron & Spice is a restaurant dedicated to serving
+                delicious food with quality ingredients and excellent
+                hospitality. We bring people together through great
+                food and memorable experiences.
+            </p>
+
+        </section>
+
+        <!-- Menu Section -->
+        <section id="menu" class="menu">
+
+            <h2>Our Special Menu</h2>
+
+            <div class="menu-container">
+
+                <article class="menu-item">
+                    <h3>Chicken Biryani</h3>
+                    <p>Traditional rice with aromatic spices and chicken.</p>
+                    <h4>Rs. 450</h4>
+                </article>
+
+                <article class="menu-item">
+                    <h3>Beef Burger</h3>
+                    <p>Juicy beef patty with fresh vegetables and sauce.</p>
+                    <h4>Rs. 650</h4>
+                </article>
+
+                <article class="menu-item">
+                    <h3>Chicken Karahi</h3>
+                    <p>Delicious chicken cooked with traditional spices.</p>
+                    <h4>Rs. 1200</h4>
+                </article>
+
+            </div>
+
+        </section>
+
+        <!-- Contact Section -->
+        <section id="contact" class="contact">
+
+            <h2>Book a Table</h2>
+
+            <p>Contact us to reserve your dining experience.</p>
+
+            <form id="contactForm">
+
+                <label for="name">Your Name:</label>
+                <input type="text" id="name"
+                    placeholder="Enter your name" required>
+
+                <label for="email">Your Email:</label>
+                <input type="email" id="email"
+                    placeholder="Enter your email" required>
+
+                <label for="date">Reservation Date:</label>
+                <input type="date" id="date" required>
+
+                <label for="message">Your Message:</label>
+                <textarea id="message"
+                    placeholder="Write your message"
+                    required></textarea>
+
+                <button type="submit" class="btn">
+                    Submit Reservation
+                </button>
+
+            </form>
+
+            <p id="formMessage"></p>
+
+        </section>
+
+    </main>
+
+    <!-- Footer -->
+    <footer>
+
+        <p style="color: white;">
+            &copy; 2026 Saffron & Spice. All Rights Reserved.
+        </p>
+
+        <p>Fresh Food | Quality Service | Great Taste</p>
+
+    </footer>
+
+</body>
+</html>

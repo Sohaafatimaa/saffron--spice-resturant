@@ -1,0 +1,46 @@
+SAFFRON & SPICE RESTAURANT
+AI PROMPTS DOCUMENTATION
+
+PROMPT 1: BUSINESS BRAND IDENTITY
+
+Create a professional restaurant brand named
+"Saffron & Spice". The restaurant should have
+a warm, elegant and welcoming identity.
+Suggest a suitable brand personality and
+describe its dining experience.
+
+PROMPT 2: WEBSITE HEADINGS AND CONTENT
+
+Generate professional and attractive headings
+and short descriptions for a restaurant website.
+Include Home, About Us, Our Menu and Contact
+sections. Use simple and engaging English.
+
+PROMPT 3: FOOD MENU DESCRIPTIONS
+
+Generate appealing descriptions for these
+restaurant dishes:
+
+1. Chicken Biryani
+2. Beef Burger
+3. Chicken Karahi
+
+Keep descriptions short and suitable for
+a professional restaurant website.
+
+PROMPT 4: CONTACT INFORMATION
+
+Generate suitable sample contact information
+and reservation form content for a fictional
+restaurant website named Saffron & Spice.
+Do not use real personal contact details.
+
+PROMPT 5: WEBSITE DESIGN
+
+Suggest a professional restaurant website
+design using HTML5, CSS and JavaScript.
+Use warm brown, golden and cream colors.
+The website should be responsive and
+user-friendly.
+
+END OF AI PROMPTS
